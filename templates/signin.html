@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign in</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='style2.css')}}" />
+  </head>
+  <body>
+    <div class="header">
+      <img
+        class="net"
+        src="https://imgs.search.brave.com/oYbfpleWnYi75-s34xROw9q28nR-L81F3LopOIER0lA/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly93d3cu/ZnJlZXBuZ2xvZ29z/LmNvbS91cGxvYWRz/L25ldGZsaXgtdHYt/bG9nby1wbmctOS5w/bmc"
+        alt=""
+      />
+
+      <button class="btnSign">Sign In</button>
+
+      <hr class="divider" />
+    </div>
+
+    <div class="mid">
+      <div class="card">
+        <h5>Step 1 of 3</h5>
+        <div class="text">
+          <h2>Welcome back!</h2>
+          <h2>Joining Netflix is easy</h2>
+        </div>
+        <h5>Enter your password and you'll be watching in no time.</h5>
+        <h6>Email</h6>
+        <h5 style="font-weight: 600; font-family: Arial, Helvetica, sans-serif">
+          {{mail}}
+        </h5>
+        <div class="pass">
+          <form>
+            <input type="password" placeholder="Password" />
+          </form>
+        </div>
+        <div class="fp">
+          <a href="{{url_for('forgot_page')}}">Forgot your password?</a>
+        </div>
+        <div class="nextBtn">
+          <button>Next</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="cont">
+        <p class="q">Questions? Call</p>
+        <a href="" class="toll"> 000-800-919-1743 (Toll-Free)</a>
+      </div>
+
+      <div class="parentLink">
+        <div class="l1">
+          <a href="" class="faq">FAQ</a>
+          <a href="" class="cp">Cookie Preferences</a>
+        </div>
+
+        <div class="l2">
+          <a href="" class="help">Help Center</a>
+          <a href="" class="corp">Corporate Information</a>
+        </div>
+
+        <div class="l3">
+          <a href="" class="terms">Terms of Use</a>
+        </div>
+
+        <div class="l4">
+          <a href="" class="priv">Privacy</a>
+        </div>
+      </div>
+
+      <div class="dd">
+        <select>
+          <option value="eng">English</option>
+          <option value="hin">Hindi</option>
+        </select>
+      </div>
+    </div>
+  </body>
+</html>

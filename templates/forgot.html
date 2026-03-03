@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="{{url_for('static',filename='forgotStyle.css')}}"
+    />
+    <title>Forgot Password</title>
+  </head>
+  <body>
+    <div class="header">
+      <img
+        class="net"
+        src="https://imgs.search.brave.com/oYbfpleWnYi75-s34xROw9q28nR-L81F3LopOIER0lA/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly93d3cu/ZnJlZXBuZ2xvZ29z/LmNvbS91cGxvYWRz/L25ldGZsaXgtdHYt/bG9nby1wbmctOS5w/bmc"
+        alt=""
+      />
+
+      <button class="signBtn">Sign In</button>
+    </div>
+
+    <hr class="divider" />
+
+    <div class="middle">
+      <div class="section">
+        <div class="s1">
+          <h3>
+            Update password, email <br />
+            or phone
+          </h3>
+        </div>
+        <h4>How would you like to reset your password?</h4>
+        <form method="POST">
+          <div class="rad">
+            <div class="r1">
+              <input
+                type="radio"
+                name="resetMethod"
+                value="email"
+                onchange="updateContent(this.value)"
+              />
+              <label>Email</label>
+            </div>
+            <div class="r2">
+              <input
+                type="radio"
+                name="resetMethod"
+                value="sms"
+                onchange="updateContent(this.value)"
+              />
+              <label>Text Message (SMS)</label>
+            </div>
+          </div>
+        </form>
+        <div id="result">{{ default_content | safe }}</div>
+        <script>
+          function updateContent(value) {
+            fetch("/forgot-action", {
+              // ✅ must match POST route
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ selected: value }),
+            })
+              .then((response) => response.text())
+              .then(
+                (data) => (document.getElementById("result").innerHTML = data),
+              )
+              .catch((error) => console.error("Error:", error));
+          }
+        </script>
+
+        <!-- <div class="mailDiv">
+          <input type="password" placeholder="Email" />
+          <button type="submit">Email Me</button>
+          <a href="">I can't remember my email address or phone number.</a>
+        </div> -->
+      </div>
+    </div>
+
+    <div class="foot">
+      <div class="cont">
+        <p class="q">Questions? Call</p>
+        <a href="" class="toll"> 000-800-919-1743 (Toll-Free)</a>
+      </div>
+      <div class="parentLink">
+        <div class="l1">
+          <a href="" class="faq">FAQ</a>
+          <a href="" class="cp">Cookie Preferences</a>
+        </div>
+
+        <div class="l2">
+          <a href="" class="help">Help Center</a>
+          <a href="" class="corp">Corporate Information</a>
+        </div>
+
+        <div class="l3">
+          <a href="" class="terms">Terms of Use</a>
+        </div>
+
+        <div class="l4">
+          <a href="" class="priv">Privacy</a>
+        </div>
+      </div>
+
+      <div class="dd">
+        <select>
+          <option value="eng">English</option>
+          <option value="hin">Hindi</option>
+        </select>
+      </div>
+    </div>
+  </body>
+</html>

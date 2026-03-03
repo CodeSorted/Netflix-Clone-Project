@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NetFlix Clone</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='style.css')}}" />
+    <!-- <link rel="stylesheet" href="style.css" /> -->
+  </head>
+  <body>
+    <div class="header">
+      <img
+        class="net"
+        src="https://imgs.search.brave.com/oYbfpleWnYi75-s34xROw9q28nR-L81F3LopOIER0lA/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly93d3cu/ZnJlZXBuZ2xvZ29z/LmNvbS91cGxvYWRz/L25ldGZsaXgtdHYt/bG9nby1wbmctOS5w/bmc"
+      />
+      <div class="container">
+        <h1>Unlimited movies,</h1>
+        <h1>shows,and more</h1>
+        <h3>Starts at $1.64.Cancel at any time.</h3>
+        <p>
+          Ready to watch? Enter your email to create or restart your membership.
+        </p>
+        <form method="POST" action="/">
+          <input
+            type="email"
+            name="email"
+            class="txt"
+            name="mail"
+            placeholder="Email address"
+          />
+          <button class="gs">Get Started ></button>
+        </form>
+      </div>
+      <div class="signBtn">
+        <button>Sign in</button>
+      </div>
+
+      <div class="dropdown">
+        <select id="lang" name="lang">
+          <option value="eng">English</option>
+          <option value="hin">Hindi</option>
+        </select>
+      </div>
+    </div>
+
+    <hr class="divider" />
+    <div class="leftBtn">
+      <div class="left">
+        <button><</button>
+      </div>
+    </div>
+
+    <div class="menu">
+      <h3>Trending Now</h3>
+      <div class="slider">
+        <img src="pin.jpg" />
+        <img src="pin.jpg" />
+        <img src="pin.jpg" />
+        <img src="pin.jpg" />
+        <img src="pin.jpg" />
+        <img src="pin.jpg" />
+      </div>
+    </div>
+    <div class="rightBtn">
+      <div class="right">
+        <button>></button>
+      </div>
+    </div>
+
+    <h2>More reasons to join</h2>
+    <div class="reasons">
+      <div class="r1">
+        <h3>Enjoy on your TV</h3>
+        <p>
+          Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray
+          players and more.
+        </p>
+      </div>
+
+      <div class="r2">
+        <h3>Download your shows to watch offline</h3>
+        <p>Save your favourites easily and always have something to watch.</p>
+      </div>
+
+      <div class="r3">
+        <h3>Watch everywhere</h3>
+        <p>
+          Stream unlimited movies and TV shows on your phone, tablet, laptop,
+          and TV.
+        </p>
+      </div>
+
+      <div class="r4">
+        <h3>Create profiles for kids</h3>
+        <p>
+          Send kids on adventures with their favourite characters in a space
+          made just for them — free with your membership.
+        </p>
+      </div>
+    </div>
+
+    <div class="faq">
+      <h3>Frequently Asked Questions</h3>
+      <div class="q1">
+        <h2>What is Netflix?</h2>
+      </div>
+
+      <div class="q1">
+        <h2>How much does Netflix cost?</h2>
+      </div>
+
+      <div class="q1">
+        <h2>Where can i watch?</h2>
+      </div>
+
+      <div class="q1">
+        <h2>How do I cancel?</h2>
+      </div>
+
+      <div class="q1">
+        <h2>What can I watch on Netflix?</h2>
+      </div>
+
+      <div class="q1">
+        <h2>Is Netflix good for kids?</h2>
+      </div>
+    </div>
+
+    <div class="foot">
+      <p>
+        Ready to watch? Enter your email to create or restart your membership.
+      </p>
+      <form>
+        <input type="email" name="mail" placeholder="Email address" />
+        <button>Get Started ></button>
+      </form>
+    </div>
+
+    <p>Questions? Call 000-800-919-1743</p>
+
+    <div class="parentLink">
+      <div class="links1">
+        <div class="l1">
+          <p>FAQ</p>
+        </div>
+
+        <div class="l2">
+          <p>investor Relations</p>
+        </div>
+
+        <div class="l3">
+          <p>Privacy</p>
+        </div>
+
+        <div class="l4">
+          <p>Speed Test</p>
+        </div>
+      </div>
+
+      <div class="links2">
+        <div class="l5">
+          <p>Help Center</p>
+        </div>
+
+        <div class="l6">
+          <p>Jobs</p>
+        </div>
+
+        <div class="l7">
+          <p>Cookie Preferences</p>
+        </div>
+
+        <div class="l8">
+          <p>Legal Notices</p>
+        </div>
+      </div>
+
+      <div class="links3">
+        <div class="l9">
+          <p>Account</p>
+        </div>
+
+        <div class="l10">
+          <p>Ways to Watch</p>
+        </div>
+
+        <div class="l11">
+          <p>Corporate Information</p>
+        </div>
+
+        <div class="l12">
+          <p>Only on Netflix</p>
+        </div>
+      </div>
+
+      <div class="links4">
+        <div class="l13">
+          <p>Media Center</p>
+        </div>
+
+        <div class="l14">
+          <p>Terms of Use</p>
+        </div>
+
+        <div class="l15">
+          <p>Contact Us</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="lastFoot">
+      <select id="lang" name="lang">
+        <option value="eng">English</option>
+        <option value="hin">Hindi</option>
+      </select>
+      <p>Netflix India</p>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,220 @@
+body {
+  margin: 0;
+  background-color: black;
+}
+
+.header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.signBtn {
+  margin-left: auto;
+  margin-right: 180px;
+  padding: 6px;
+  width: 70px;
+  border: none;
+  border-radius: 3px;
+  background-color: red;
+  color: white;
+  font-weight: 550;
+}
+
+.divider {
+  border: none;
+  background-color: rgb(50, 39, 39);
+  height: 0.1px;
+}
+
+.net {
+  width: 175px;
+  height: 50px;
+  margin-left: 140px;
+  margin-top: 20px;
+}
+
+.middle {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.section {
+  width: 480px;
+  height: 80vh;
+  background-color: white;
+  padding: 0 0 0 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: justify;
+  /* align-items: center; */
+}
+
+.s1 h3 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  font-size: 30px;
+  margin-bottom: 3px;
+}
+
+.section h4 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 100;
+}
+
+.rad {
+  display: flex;
+  flex-direction: column;
+}
+
+.r1 label {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.r1 input {
+  accent-color: black;
+}
+
+.r2 input {
+  accent-color: black;
+}
+
+.r2 label {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.mailDiv input {
+  width: calc(100% - 40px);
+  box-sizing: border-box;
+  padding: 7px;
+  height: 46px;
+  border-radius: 5px;
+  border: solid 1px;
+  margin-top: 10px;
+}
+
+.mailDiv input::placeholder {
+  font-size: 20px;
+}
+
+.mailDiv button {
+  width: calc(100% - 40px);
+  margin-top: 25px;
+  height: 46px;
+  background-color: red;
+  border: none;
+  border-radius: 5px;
+  font-size: 20px;
+  color: white;
+  font-weight: 600;
+}
+
+.mailDiv a {
+  color: black;
+  display: block;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: 25px;
+}
+
+.mailDiv p {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.foot {
+  width: 100%;
+  height: 300px;
+  background-color: rgb(23, 21, 21);
+}
+
+.cont {
+  display: flex;
+  /* flex-direction: column; */
+  align-items: flex-end;
+}
+.cont p {
+  color: white;
+}
+
+.parentLink {
+  display: flex;
+}
+
+.q {
+  font-family: Arial, Helvetica, sans-serif;
+  /* margin-top: 80px; */
+  margin-left: 140px;
+  display: block;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.toll {
+  font-family: Arial, Helvetica, sans-serif;
+  /* margin-top: 80px; */
+  margin-left: 5px;
+  display: block;
+  margin-bottom: 15px;
+  color: white;
+  text-decoration: none;
+}
+
+.faq {
+  font-family: Arial, Helvetica, sans-serif;
+  margin-left: 140px;
+  display: block;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.cp {
+  font-family: Arial, Helvetica, sans-serif;
+  margin-left: 140px;
+  display: block;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.l2 {
+  display: flex;
+  flex-direction: column;
+}
+
+.terms {
+  font-family: Arial, Helvetica, sans-serif;
+  margin-left: 140px;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.priv {
+  font-family: Arial, Helvetica, sans-serif;
+  margin-left: 140px;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.help {
+  font-family: Arial, Helvetica, sans-serif;
+  margin-left: 140px;
+  /* display: block; */
+  margin-bottom: 15px;
+  color: white;
+}
+
+.corp {
+  font-family: Arial, Helvetica, sans-serif;
+  margin-left: 140px;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.dd select {
+  margin-left: 140px;
+  margin-top: 20px;
+  width: 140px;
+  padding: 5px;
+  border-radius: 5px;
+  background: transparent;
+  color: white;
+}

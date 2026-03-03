@@ -1,0 +1,277 @@
+body {
+  position: relative;
+  margin: 0;
+  background-color: black;
+  overflow-x: hidden;
+}
+
+/* HEADER */
+.header {
+  background-image:
+    linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 1),
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 1)
+    ),
+    url("https://imgs.search.brave.com/cThOZfmGZGEbL4dQZFkhwWNRdsgVxmNmEbzbt4PPL-0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJhY2Nlc3Mu/Y29tL2Z1bGwvMzY1/ODYwMC5qcGc");
+  background-size: contain;
+  background-position: center;
+}
+
+/* CENTER CONTAINER */
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+/* INPUT TEXTBOX */
+.txt {
+  width: 450px;
+  height: 50px;
+  font-size: 18px;
+  border-radius: 3px;
+  background-color: rgba(0, 0, 0, 0.7);
+  border: 1px solid white;
+  padding: 5px;
+  color: red; /* typed text color */
+}
+
+/* IMAGE */
+.net {
+  width: 175px;
+  height: 50px;
+  margin-left: 140px;
+  margin-top: 30px;
+}
+
+/* BUTTON */
+.gs {
+  font-size: 25px;
+  font-weight: bold;
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  padding: 13px 20px;
+  margin-left: 5px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+/* HEADINGS */
+h1 {
+  margin-bottom: 2px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: white;
+  font-weight: 900;
+  font-size: 50px;
+}
+
+h2 {
+  color: white;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin-left: 140px;
+}
+
+h3 {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: white;
+  font-weight: bold;
+}
+
+p {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: white;
+  font-weight: bold;
+}
+
+/* SIGN BUTTON */
+.signBtn button {
+  position: absolute;
+  top: 20px;
+  right: 150px;
+  padding: 15px 20px;
+  font-size: 10px;
+  width: 100px;
+  color: white;
+  border-radius: 5%;
+  border: none;
+  background-color: red;
+}
+
+/* DROPDOWN */
+.dropdown {
+  position: absolute;
+  top: 20px;
+  right: 240px;
+  padding: 15px 20px;
+  font-size: 5px;
+  background: transparent;
+  height: fit-content;
+}
+
+/* MENU */
+.menu h3 {
+  margin-left: 140px;
+}
+
+.menu img {
+  margin-left: 140px;
+  border-radius: 5%;
+  width: 150px;
+}
+
+/* REASONS SECTION */
+.reasons {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.r1,
+.r2,
+.r3,
+.r4 {
+  flex: 1 1 220px;
+  min-height: 300px;
+  background-color: lightblue;
+  margin: 10px;
+  border-radius: 5%;
+  padding: 10px;
+}
+
+.r1 {
+  margin-left: 140px;
+}
+
+/* FAQ */
+.faq {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.faq h3 {
+  margin-left: 140px;
+}
+
+/* QUESTION BOX */
+.q1 {
+  background-color: grey;
+  margin-left: 140px;
+  margin-right: 140px;
+  padding-top: 7px;
+  padding-bottom: 7px;
+}
+
+.q1 h2 {
+  font-weight: lighter;
+}
+
+/* FOOTER */
+.foot {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.foot p {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: white;
+}
+
+/* LINKS */
+.parentLink {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.l1,
+.l2,
+.l3,
+.l4,
+.l5,
+.l6,
+.l7,
+.l8,
+.l9,
+.l10,
+.l11,
+.l12,
+.l13,
+.l14,
+.l15 {
+  margin-left: 140px;
+  font-size: smaller;
+}
+
+/* LAST FOOTER */
+.lastFoot {
+  margin-left: 140px;
+  margin-top: 20px;
+}
+
+.lastFoot p {
+  margin-top: 20px;
+}
+
+.slider {
+  overflow-x: auto;
+  overflow-y: hidden;
+  display: flex;
+  gap: 2px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+  cursor: pointer;
+  padding: 20px 0;
+  /* overflow: visible; */
+  transition:
+    0.3s ease,
+    box-shadow 0.4s ease;
+}
+
+.slider img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+.slider img {
+  width: 200px;
+  height: auto; /* let image keep natural ratio */
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.slider::-webkit-scrollbar {
+  display: none;
+}
+
+.right {
+  height: 100%;
+  position: absolute;
+  right: 0;
+}
+
+.rightBtn {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.leftBtn {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.left {
+  position: absolute;
+  height: 100%;
+  left: 0;
+}
